@@ -24,6 +24,13 @@ I'm a Computer Engineering student specializing in Artificial Intelligence at Dj
 * CSS
 * JavaScript
 
+##  Cureently Working On
+
+*  Building an AI-focused portfolio for remote opportunities.
+*  Expanding my Python and machine learning projects.
+*  Developing open-source repositories and improving GitHub documentation.
+
+
 ##  Languages
 
 *  Arabic — Native
