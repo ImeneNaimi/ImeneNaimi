@@ -28,7 +28,7 @@ I'm a Computer Engineering student specializing in Artificial Intelligence at Dj
 
 *  Arabic — Native
 *  French — Fluent
-   English — Fluent
+*  English — Fluent
 
 
 ##  Featured Projects
